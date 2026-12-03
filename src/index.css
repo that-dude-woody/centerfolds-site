@@ -1,0 +1,147 @@
+:root {
+  --ink: #080609;
+  --ink-soft: #0d090e;
+  --wine: #25070f;
+  --oxblood: #4a0f24;
+  --red: #b0114a;
+  --red-bright: #ef3d7b;
+  --gold: #d4af72;
+  --gold-soft: #e6c99a;
+  --champagne: #f4e9d9;
+  --paper: #efe3d3;
+  --paper-dim: #d5c6b6;
+  --smoke: #ab9ca3;
+  --neon-pink: #ff4fa3;
+  --neon-violet: #a98bff;
+  --ice: #d9e8ff;
+  --line: rgba(212, 175, 114, 0.28);
+  --line-soft: rgba(244, 233, 217, 0.1);
+  --chrome: linear-gradient(
+    105deg,
+    #fffaf4 0%,
+    #cfc8dd 9%,
+    #ffd7e9 20%,
+    #8f81a8 32%,
+    #fbf8ff 45%,
+    #d9b7ce 56%,
+    #7d6c96 66%,
+    #ff9dcb 80%,
+    #ead8c4 90%,
+    #fffaf4 100%
+  );
+
+  --serif: 'Bodoni Moda', Didot, 'Times New Roman', serif;
+  --sans: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+
+  --pad: clamp(1.25rem, 4vw, 4.5rem);
+  --max: 1380px;
+
+  font-family: var(--sans);
+  color: var(--paper);
+  background: var(--ink);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--ink);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  overflow-x: hidden;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--sans);
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+p,
+h1,
+h2,
+h3,
+figure,
+blockquote,
+dl,
+dd {
+  margin: 0;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+::selection {
+  background: var(--neon-pink);
+  color: var(--ink);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080609;
+}
+
+::-webkit-scrollbar-thumb {
+  border: 3px solid #080609;
+  border-radius: 999px;
+  background: linear-gradient(180deg, var(--neon-pink), var(--neon-violet));
+}
+
+:focus-visible {
+  outline: 1px solid var(--gold-soft);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
